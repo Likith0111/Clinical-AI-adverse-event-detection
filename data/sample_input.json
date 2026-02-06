@@ -1,0 +1,82 @@
+{
+  "batch_id": "sample_batch_001",
+  "patients": [
+    {
+      "patient_id": "P001",
+      "procedure": "Laparoscopic cholecystectomy",
+      "procedure_date": "2026-02-01",
+      "symptoms_reported": [
+        "fever",
+        "abdominal pain",
+        "nausea"
+      ],
+      "symptom_onset": "24 hours post-procedure",
+      "vitals": {
+        "temperature": 101.8,
+        "heart_rate": 102,
+        "blood_pressure": "130/85"
+      }
+    },
+    {
+      "patient_id": "P002",
+      "procedure": "Knee arthroscopy",
+      "procedure_date": "2026-01-30",
+      "symptoms_reported": [
+        "mild swelling",
+        "localized pain"
+      ],
+      "symptom_onset": "48 hours post-procedure",
+      "vitals": {
+        "temperature": 98.6,
+        "heart_rate": 76,
+        "blood_pressure": "122/78"
+      }
+    },
+    {
+      "patient_id": "P003",
+      "procedure": "Appendectomy",
+      "procedure_date": "2026-02-02",
+      "symptoms_reported": [
+        "severe abdominal pain",
+        "vomiting",
+        "fever"
+      ],
+      "symptom_onset": "12 hours post-procedure",
+      "vitals": {
+        "temperature": 102.4,
+        "heart_rate": 115,
+        "blood_pressure": "118/74"
+      }
+    },
+    {
+      "patient_id": "P004",
+      "procedure": "Cataract surgery",
+      "procedure_date": "2026-01-28",
+      "symptoms_reported": [
+        "blurred vision",
+        "mild eye irritation"
+      ],
+      "symptom_onset": "72 hours post-procedure",
+      "vitals": {
+        "temperature": 98.4,
+        "heart_rate": 72,
+        "blood_pressure": "120/80"
+      }
+    },
+    {
+      "patient_id": "P005",
+      "procedure": "Total hip replacement",
+      "procedure_date": "2026-01-29",
+      "symptoms_reported": [
+        "shortness of breath",
+        "chest pain"
+      ],
+      "symptom_onset": "36 hours post-procedure",
+      "vitals": {
+        "temperature": 99.1,
+        "heart_rate": 120,
+        "blood_pressure": "135/90"
+      }
+    }
+  ]
+}

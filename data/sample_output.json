@@ -1,0 +1,40 @@
+{
+  "batch_id": "sample_batch_001",
+  "results": [
+    {
+      "patient_id": "P001",
+      "adverse_event": "ADVERSE",
+      "reason": "Fever (101.8 F) with tachycardia (102 bpm) and abdominal pain 24 hours post-cholecystectomy suggests possible surgical site infection or intra-abdominal complication requiring clinical evaluation.",
+      "recommended_action": "OFFICE_VISIT_REQUIRED",
+      "confidence_score": 0.85
+    },
+    {
+      "patient_id": "P002",
+      "adverse_event": "NOT_ADVERSE",
+      "reason": "Mild swelling and localized pain are expected findings 48 hours after knee arthroscopy. All vital signs are within normal limits indicating normal post-operative recovery.",
+      "recommended_action": "MONITOR_ONLY",
+      "confidence_score": 0.90
+    },
+    {
+      "patient_id": "P003",
+      "adverse_event": "ADVERSE",
+      "reason": "High fever (102.4 F), severe abdominal pain, vomiting, and tachycardia (115 bpm) just 12 hours post-appendectomy are highly concerning for surgical complication such as anastomotic leak, abscess, or peritonitis.",
+      "recommended_action": "ADMIT_TO_HOSPITAL",
+      "confidence_score": 0.92
+    },
+    {
+      "patient_id": "P004",
+      "adverse_event": "ADVERSE",
+      "reason": "Persistent blurred vision 72 hours after cataract surgery warrants evaluation to rule out corneal edema, elevated intraocular pressure, or early endophthalmitis, though vitals are stable.",
+      "recommended_action": "TELEHEALTH_FOLLOW_UP",
+      "confidence_score": 0.70
+    },
+    {
+      "patient_id": "P005",
+      "adverse_event": "ADVERSE",
+      "reason": "Shortness of breath and chest pain with tachycardia (120 bpm) 36 hours after hip replacement are classic warning signs of pulmonary embolism, a known high-risk complication of orthopedic surgery.",
+      "recommended_action": "ADMIT_TO_HOSPITAL",
+      "confidence_score": 0.95
+    }
+  ]
+}
